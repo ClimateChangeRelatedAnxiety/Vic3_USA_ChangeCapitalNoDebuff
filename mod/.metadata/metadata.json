@@ -1,14 +1,14 @@
 {
-  "name" : "Name of your Mod",
-  "id" : "com.github.your-github-name.your-repo-name",
-  "version" : "0.1.0",
-  "game_id" : "victoria3",
-  "picture" : "thumbnail.png",
-  "supported_game_version" : "1.8.*",
-  "short_description" : "Description of your Mod",
-  "tags" : [],
-  "relationships" : [],
-  "game_custom_data" : {
+"name" : "Legitimate US Capital Change",
+"id" : "com.github.ClimateChangeRelatedAnxiety.Vic3_USA_ChangeCapitalNoDebuff",
+"version" : "0.1.0",
+"game_id" : "victoria3",
+"picture" : "thumbnail.png",
+"supported_game_version" : "1.8.*",
+"short_description" : "Description of your Mod",
+"tags" : ["Balance","Fixes"],
+"relationships" : [],
+"game_custom_data" : {
     "multiplayer_synchronized" : true
-  }
+}
 }

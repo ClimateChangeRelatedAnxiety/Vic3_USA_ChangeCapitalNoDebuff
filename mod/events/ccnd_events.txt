@@ -1,0 +1,9 @@
+﻿namespace = ccnd_error_suppression
+
+ccnd_error_suppression.0001 = {
+  hidden = yes
+  orphan = yes
+  trigger = {
+    exists = global_var:ccnd_is_loaded
+  }
+}
